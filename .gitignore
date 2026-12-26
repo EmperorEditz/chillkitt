@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+chillkit-checkout/.env
+chillkit-checkout/node_modules
+.DS_Store
+Thumbs.db
+*.log
